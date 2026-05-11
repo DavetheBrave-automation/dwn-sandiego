@@ -1,0 +1,2150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Window Cleaning San Diego | Dave's Window Ninjas | La Jolla, Del Mar, Encinitas, Carlsbad</title>
+  <meta name="description" content="San Diego's trusted window cleaning pros for 20 years. Serving La Jolla, Del Mar, Encinitas, Carlsbad, Solana Beach, Carmel Valley & North County. Free quotes. 858-634-0085." />
+  <meta name="keywords" content="window cleaning San Diego, window washing La Jolla, window cleaning Del Mar, window cleaning Encinitas, window cleaning Carlsbad, window cleaning Solana Beach, window cleaning Carmel Valley, window cleaning Carmel Mountain, window cleaning Del Sur, North County window cleaning, solar panel cleaning San Diego, gutter cleaning San Diego, pressure washing San Diego" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dave's Window Ninjas | San Diego Window Cleaning" />
+  <meta property="og:description" content="20 years serving San Diego. La Jolla, Del Mar, Encinitas, Carlsbad & North County. Call 858-634-0085." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daveswindowninjas.com" />
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Dave's Window Ninjas",
+    "telephone": "858-634-0085",
+    "email": "DavesWindowNinjas@gmail.com",
+    "url": "https://daveswindowninjas.com",
+    "description": "Professional window cleaning serving San Diego North County for 20 years.",
+    "areaServed": [
+      "La Jolla", "Del Mar", "Encinitas",
+      "Carlsbad", "Solana Beach", "Carmel Valley",
+      "Carmel Mountain Ranch", "Del Sur",
+      "Rancho Bernardo", "Rancho Santa Fe",
+      "4S Ranch", "Scripps Ranch", "Poway",
+      "Oceanside", "San Diego North County"
+    ],
+    "priceRange": "$$",
+    "openingHours": "Mo-Sa 07:30-18:00"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: #f5f6fa;
+      color: #1a1a2e;
+      min-height: 100vh;
+    }
+
+    /* ============================================================
+       DESIGN TOKENS
+    ============================================================ */
+    :root {
+      --navy:        #0D1F56;
+      --navy-mid:    #162a72;
+      --navy-light:  #1e3a9e;
+      --green:       #4DB848;
+      --green-dark:  #389635;
+      --green-light: #e8f7e7;
+      --white:       #ffffff;
+      --offwhite:    #f5f6fa;
+      --gray:        #e9ecf4;
+      --gray-mid:    #c8cde0;
+      --text:        #1a1a2e;
+      --muted:       #5a618a;
+      --radius:      10px;
+      --shadow:      0 4px 20px rgba(13,31,86,0.10);
+      --shadow-sm:   0 2px 8px rgba(13,31,86,0.08);
+    }
+
+    /* ============================================================
+       HEADER / NAV
+    ============================================================ */
+    header {
+      background: var(--navy);
+      padding: 0 24px;
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.25);
+    }
+    .header-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 28px;
+      color: var(--white);
+      letter-spacing: 1.5px;
+      text-decoration: none;
+      line-height: 1;
+    }
+    .logo span { color: var(--green); }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .header-phone {
+      color: var(--green);
+      font-weight: 800;
+      font-size: 15px;
+      text-decoration: none;
+    }
+    .header-phone:hover { color: #7dd979; }
+    .btn-quote {
+      background: var(--green);
+      color: var(--white);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 9px 20px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-quote:hover { background: var(--green-dark); }
+    .btn-book {
+      background: var(--green);
+      color: var(--white);
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 9px 20px;
+      border-radius: 6px;
+      border: 2px solid var(--green);
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.18s, border-color 0.18s;
+    }
+    .btn-book:hover { background: var(--green-dark); border-color: var(--green-dark); }
+
+    /* HAMBURGER + MOBILE MENU */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      width: 32px;
+      height: 26px;
+      background: none;
+      border: none;
+      padding: 4px 0;
+      cursor: pointer;
+    }
+    .hamburger span {
+      display: block;
+      height: 3px;
+      width: 100%;
+      background: var(--white);
+      border-radius: 2px;
+      transition: transform 0.25s, opacity 0.2s;
+    }
+    .hamburger[aria-expanded="true"] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .hamburger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: var(--navy);
+      padding: 80px 24px 32px;
+      transform: translateY(-100%);
+      transition: transform 0.28s ease;
+      z-index: 199;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+      max-height: 100vh;
+      overflow-y: auto;
+    }
+    .mobile-menu.open { transform: translateY(0); }
+    .mobile-menu-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 24px;
+      width: 44px;
+      height: 44px;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .mobile-menu-link {
+      display: block;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 17px;
+      padding: 14px 8px;
+      min-height: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      letter-spacing: 0.3px;
+    }
+    .mobile-menu-link:hover { color: var(--green); }
+    .mobile-menu-book {
+      display: block;
+      margin-top: 16px;
+      background: var(--green);
+      color: var(--white);
+      text-align: center;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 16px;
+      min-height: 52px;
+      border-radius: 10px;
+      letter-spacing: 0.5px;
+    }
+    .mobile-menu-book:hover { background: var(--green-dark); }
+
+    /* ============================================================
+       TAB NAVIGATION
+    ============================================================ */
+    .tab-nav {
+      background: var(--white);
+      border-bottom: 2px solid var(--gray);
+      position: sticky;
+      top: 64px;
+      z-index: 100;
+    }
+    .tab-nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      padding: 0 24px;
+    }
+    .tab-btn {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      color: var(--muted);
+      padding: 16px 28px;
+      border: none;
+      background: none;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+      letter-spacing: 0.3px;
+      transition: color 0.2s, border-color 0.2s;
+      white-space: nowrap;
+    }
+    .tab-btn:hover { color: var(--navy); }
+    .tab-btn.active {
+      color: var(--navy);
+      border-bottom-color: var(--green);
+    }
+
+    /* ============================================================
+       TAB PANELS
+    ============================================================ */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* ============================================================
+       HERO (WINDOW CLEANING)
+    ============================================================ */
+    .hero {
+      background: var(--navy);
+      padding: 56px 24px 0;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: end;
+      gap: 32px;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(77,184,72,0.15);
+      border: 1px solid rgba(77,184,72,0.35);
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(48px, 8vw, 78px);
+      color: var(--white);
+      line-height: 0.92;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .hero-title .accent { color: var(--green); }
+    .hero-desc {
+      font-size: 16px;
+      color: rgba(255,255,255,0.72);
+      line-height: 1.65;
+      max-width: 480px;
+      margin-bottom: 28px;
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 48px;
+    }
+    .btn-primary {
+      background: var(--green);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--green-dark); }
+    .btn-secondary {
+      background: rgba(255,255,255,0.1);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      border: 1.5px solid rgba(255,255,255,0.25);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.18); }
+    .hero-ninja-wrap {
+      padding-bottom: 0;
+      align-self: flex-end;
+    }
+    .hero-ninja-emoji {
+      font-size: 120px;
+      line-height: 1;
+      display: block;
+      filter: drop-shadow(0 8px 24px rgba(0,0,0,0.4));
+    }
+    .hero-logo-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      padding: 0;
+    }
+    .hero-logo-img {
+      width: 90%;
+      max-width: 620px;
+      min-width: 320px;
+      height: auto;
+      object-fit: contain;
+      animation: float 3s ease-in-out infinite;
+      filter:
+        drop-shadow(0px 0px 30px rgba(77, 184, 72, 0.5))
+        drop-shadow(0px 0px 60px rgba(77, 184, 72, 0.25))
+        drop-shadow(0px 12px 24px rgba(0, 0, 0, 0.6))
+        brightness(1.15)
+        contrast(1.1);
+    }
+    @keyframes float {
+      0%   { transform: translateY(0px) scale(1); }
+      50%  { transform: translateY(-16px) scale(1.02); }
+      100% { transform: translateY(0px) scale(1); }
+    }
+    .hero-right,
+    .hero-image,
+    .hero-visual,
+    [class*="hero-right"] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 400px;
+    }
+
+    /* WAVE */
+    .wave-wrap { background: var(--navy); line-height: 0; }
+    .wave-wrap svg { display: block; width: 100%; }
+
+    /* ============================================================
+       TRUST BAR
+    ============================================================ */
+    .trust-bar {
+      background: var(--green);
+      padding: 12px 0;
+      overflow: hidden;
+      position: relative;
+    }
+    .trust-bar::before,
+    .trust-bar::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 60px;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .trust-bar::before { left: 0;  background: linear-gradient(to right, var(--green), rgba(77,184,72,0)); }
+    .trust-bar::after  { right: 0; background: linear-gradient(to left,  var(--green), rgba(77,184,72,0)); }
+    .trust-bar-inner {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      width: max-content;
+      animation: trust-scroll 32s linear infinite;
+    }
+    @keyframes trust-scroll {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    .trust-bar:hover .trust-bar-inner { animation-play-state: paused; }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .trust-dot {
+      width: 6px; height: 6px;
+      background: rgba(255,255,255,0.55);
+      border-radius: 50%;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .trust-bar-inner { animation: none; }
+    }
+
+    /* ============================================================
+       SECTION WRAPPER
+    ============================================================ */
+    .section {
+      padding: 56px 24px;
+    }
+    .section-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .section-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(32px, 5vw, 46px);
+      color: var(--navy);
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      line-height: 1;
+    }
+    .section-sub {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.65;
+      max-width: 560px;
+      margin-bottom: 36px;
+    }
+
+    /* ============================================================
+       WINDOW CLEANING — SERVICE TIERS
+    ============================================================ */
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+    .tier-card {
+      background: var(--white);
+      border-radius: 14px;
+      border: 1.5px solid var(--gray);
+      overflow: hidden;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+    }
+    .tier-card.featured {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(77,184,72,0.15), var(--shadow);
+    }
+    .tier-badge {
+      position: absolute;
+      top: 14px; right: 14px;
+      background: var(--green);
+      color: var(--white);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+    .tier-header {
+      background: var(--navy);
+      padding: 22px 22px 18px;
+    }
+    .tier-icon { font-size: 28px; margin-bottom: 8px; }
+    .tier-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      color: var(--white);
+      letter-spacing: 1px;
+      line-height: 1;
+    }
+    .tier-tagline {
+      font-size: 12px;
+      color: rgba(255,255,255,0.6);
+      margin-top: 4px;
+    }
+    .tier-body { padding: 20px 22px; }
+    .tier-includes {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+    .tier-list { list-style: none; }
+    .tier-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 14px;
+      color: var(--text);
+      font-weight: 600;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--gray);
+      line-height: 1.4;
+    }
+    .tier-list li:last-child { border-bottom: none; }
+    .tier-list li::before {
+      content: '';
+      width: 7px; height: 7px;
+      background: var(--green);
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 5px;
+    }
+    .tier-cta {
+      margin-top: 18px;
+      width: 100%;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 14px;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.3px;
+    }
+    .tier-cta:hover { background: var(--navy-light); }
+    .tier-card.featured .tier-cta { background: var(--green); }
+    .tier-card.featured .tier-cta:hover { background: var(--green-dark); }
+
+    /* ============================================================
+       WINDOW CLEANING — WHY US / DETAILS
+    ============================================================ */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .why-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 22px 20px;
+      border: 1.5px solid var(--gray);
+    }
+    .why-icon { font-size: 28px; margin-bottom: 10px; }
+    .why-title {
+      font-weight: 800;
+      font-size: 15px;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+    .why-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* PROCESS STEPS */
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0;
+      margin-bottom: 48px;
+      background: var(--navy);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .step {
+      padding: 28px 22px;
+      position: relative;
+      border-right: 1px solid rgba(255,255,255,0.08);
+    }
+    .step:last-child { border-right: none; }
+    .step-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 40px;
+      color: rgba(77,184,72,0.3);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .step-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .step-desc {
+      font-size: 12px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.5;
+    }
+
+    /* ============================================================
+       ADD-ONS TAB
+    ============================================================ */
+    .addons-hero {
+      background: var(--navy);
+      padding: 48px 24px 40px;
+    }
+    .addons-hero-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .addons-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(40px, 7vw, 64px);
+      color: var(--white);
+      letter-spacing: 1px;
+      line-height: 0.95;
+      margin-bottom: 12px;
+    }
+    .addons-title .accent { color: var(--green); }
+    .addons-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+      max-width: 520px;
+      line-height: 1.6;
+    }
+
+    .addons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .addon-card {
+      background: var(--white);
+      border-radius: 14px;
+      border: 1.5px solid var(--gray);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .addon-img-area {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 22px;
+    }
+    .addon-emoji { font-size: 40px; }
+    .addon-tag {
+      background: rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.8);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+    .addon-body { padding: 20px 22px; }
+    .addon-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      color: var(--navy);
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    .addon-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+    .addon-bullets { list-style: none; margin-bottom: 16px; }
+    .addon-bullets li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      padding: 4px 0;
+    }
+    .addon-bullets li::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .addon-cta {
+      width: 100%;
+      background: var(--offwhite);
+      border: 1.5px solid var(--gray-mid);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 13px;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      letter-spacing: 0.3px;
+    }
+    .addon-cta:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+
+    /* ============================================================
+       QUOTE FORM TAB
+    ============================================================ */
+    .quote-hero {
+      background: var(--navy);
+      padding: 48px 24px 40px;
+    }
+    .quote-hero-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .quote-hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(40px, 6vw, 60px);
+      color: var(--white);
+      letter-spacing: 1px;
+      line-height: 0.95;
+      margin-bottom: 14px;
+    }
+    .quote-hero-title span { color: var(--green); }
+    .quote-hero-sub {
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+    .quote-promise-list { list-style: none; }
+    .quote-promise-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      color: rgba(255,255,255,0.85);
+      padding: 6px 0;
+    }
+    .qp-dot {
+      width: 8px; height: 8px;
+      background: var(--green);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .quote-contact-box {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .qcb-label {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+    .qcb-phone {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px;
+      color: var(--white);
+      letter-spacing: 1px;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .qcb-sms {
+      font-size: 12px;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 20px;
+    }
+    .qcb-email {
+      font-size: 13px;
+      color: var(--green);
+      font-weight: 700;
+      word-break: break-all;
+    }
+
+    /* FORM CARD */
+    .form-section-wrap {
+      padding: 48px 24px;
+      background: var(--offwhite);
+    }
+    .form-card {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--white);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      border: 1.5px solid var(--gray);
+      overflow: hidden;
+    }
+    .form-card-header {
+      background: var(--green);
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .form-card-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      color: var(--white);
+      letter-spacing: 1px;
+    }
+    .form-card-emoji { font-size: 28px; }
+    .form-body { padding: 32px; }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .fgroup { display: flex; flex-direction: column; gap: 6px; }
+    .fgroup.full { grid-column: 1 / -1; }
+    .fgroup label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--navy);
+      text-transform: uppercase;
+    }
+    .fgroup input,
+    .fgroup select,
+    .fgroup textarea {
+      background: var(--offwhite);
+      border: 1.5px solid var(--gray-mid);
+      border-radius: 8px;
+      padding: 11px 14px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      outline: none;
+      width: 100%;
+      transition: border-color 0.2s;
+    }
+    .fgroup input::placeholder,
+    .fgroup textarea::placeholder { color: #b0b5cc; font-weight: 400; }
+    .fgroup input:focus,
+    .fgroup select:focus,
+    .fgroup textarea:focus {
+      border-color: var(--green);
+      background: var(--white);
+    }
+    .fgroup textarea { resize: vertical; min-height: 90px; }
+
+    /* SERVICES CHECKBOXES */
+    .services-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--navy);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .services-checks {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .check-label {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--offwhite);
+      border: 1.5px solid var(--gray);
+      border-radius: 7px;
+      padding: 9px 12px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .check-label:hover { border-color: var(--green); background: var(--green-light); }
+    .check-label input { accent-color: var(--green); width: 15px; height: 15px; cursor: pointer; }
+
+    /* SUBMIT */
+    .form-submit-row {
+      margin-top: 24px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .btn-submit {
+      flex: 1;
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      padding: 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn-submit:hover { background: var(--navy-light); }
+    .btn-submit:disabled { opacity: 0.55; cursor: not-allowed; }
+    .form-privacy {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.5;
+      max-width: 160px;
+      text-align: center;
+    }
+
+    /* STATUS */
+    #form-status {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+      display: none;
+    }
+    #form-status.success {
+      background: var(--green-light);
+      color: var(--green-dark);
+      border: 1.5px solid var(--green);
+      display: block;
+    }
+    #form-status.error {
+      background: #fdeaea;
+      color: #b91c1c;
+      border: 1.5px solid #fca5a5;
+      display: block;
+    }
+    #form-status.loading {
+      background: var(--offwhite);
+      color: var(--muted);
+      border: 1.5px solid var(--gray-mid);
+      display: block;
+    }
+
+    /* TWO-STEP FLOW NOTE (above quote form) */
+    .form-step-note {
+      background: var(--green-light);
+      border-left: 4px solid var(--green);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      color: var(--navy);
+      line-height: 1.55;
+    }
+    .form-step-note strong {
+      color: var(--green-dark);
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+
+    /* POST-SUBMIT BOOKING CTA */
+    .post-submit-book {
+      display: block;
+      margin-top: 14px;
+      background: var(--green);
+      color: var(--white);
+      text-align: center;
+      text-decoration: none;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 22px;
+      letter-spacing: 1.5px;
+      padding: 16px 22px;
+      min-height: 56px;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(77,184,72,0.35);
+      transition: background 0.18s, transform 0.18s;
+    }
+    .post-submit-book:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+    }
+
+    /* ============================================================
+       BOOK ONLINE SECTION (above footer)
+    ============================================================ */
+    .book-online {
+      background: #f5f5f5;
+      padding: 64px 24px;
+      text-align: center;
+    }
+    .book-online-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .book-online-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(36px, 6vw, 54px);
+      color: var(--navy);
+      letter-spacing: 1px;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .book-online-body {
+      font-size: 17px;
+      color: var(--text);
+      line-height: 1.55;
+      margin-bottom: 28px;
+    }
+    .book-online-btn {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 18px;
+      padding: 18px 38px;
+      min-height: 56px;
+      border-radius: 12px;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      box-shadow: 0 6px 20px rgba(77,184,72,0.35);
+      transition: background 0.18s, transform 0.18s;
+    }
+    .book-online-btn:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+    }
+    .book-online-fallback {
+      margin-top: 22px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    .book-online-fallback a {
+      color: var(--navy);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer {
+      background: var(--navy);
+      padding: 36px 24px 24px;
+      text-align: center;
+    }
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      color: var(--white);
+      letter-spacing: 1.5px;
+      margin-bottom: 4px;
+    }
+    .footer-logo span { color: var(--green); }
+    .footer-tagline {
+      font-size: 13px;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 16px;
+    }
+    .footer-phone {
+      display: inline-block;
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--green);
+      text-decoration: none;
+      margin-bottom: 4px;
+    }
+    .footer-phone:hover { color: #7dd979; }
+    .footer-loc {
+      font-size: 12px;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 24px;
+    }
+    .footer-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 16px;
+    }
+    .footer-legal {
+      font-size: 11px;
+      color: rgba(255,255,255,0.25);
+    }
+
+    /* ============================================================
+       RESPONSIVE — TABLET & MOBILE
+    ============================================================ */
+    @media (max-width: 768px) {
+      /* prevent any horizontal scroll */
+      html, body { overflow-x: hidden; max-width: 100%; }
+      img { max-width: 100%; height: auto; }
+
+      /* HEADER: hide desktop nav, show hamburger */
+      header { padding: 0 16px; }
+      .header-inner { height: 60px; }
+      .logo { font-size: 22px; }
+      .header-right { display: none; }
+      .hamburger { display: flex; }
+
+      /* TAB NAV: horizontal scroll, no wrap */
+      .tab-nav { top: 60px; }
+      .tab-nav-inner {
+        padding: 0 12px;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .tab-nav-inner::-webkit-scrollbar { display: none; }
+      .tab-btn {
+        padding: 14px 18px;
+        font-size: 14px;
+        min-height: 48px;
+        flex: 0 0 auto;
+      }
+
+      /* HERO */
+      .hero { padding: 36px 16px 0; }
+      .hero-inner { grid-template-columns: 1fr; gap: 16px; }
+      .hero-ninja-wrap { display: none; }
+      .hero-logo-wrap {
+        padding: 20px 0;
+      }
+      .hero-logo-img {
+        width: 75%;
+        max-width: 280px;
+        min-width: 180px;
+        margin: 0 auto;
+        display: block;
+      }
+      .hero-title { font-size: clamp(2rem, 8vw, 4rem); }
+      .hero-desc {
+        font-size: clamp(1rem, 4vw, 1.5rem);
+        line-height: 1.55;
+        margin-bottom: 24px;
+      }
+      .hero-ctas {
+        flex-direction: column;
+        gap: 12px;
+        padding-bottom: 36px;
+      }
+      .hero-ctas .btn-primary,
+      .hero-ctas .btn-secondary {
+        width: 100%;
+        min-height: 52px;
+        text-align: center;
+        font-size: 16px;
+        padding: 14px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* TRUST BAR */
+      .trust-bar { padding: 14px 16px; }
+      .trust-bar-inner { gap: 14px 18px; }
+      .trust-item { font-size: 13px; }
+
+      /* SECTIONS */
+      .section { padding: 44px 16px; }
+      .section-title { font-size: clamp(28px, 7vw, 40px); }
+      .section-sub { font-size: 16px; }
+
+      /* TIER CARDS — single column */
+      .tiers-grid { grid-template-columns: 1fr; gap: 16px; }
+      .tier-cta { min-height: 48px; font-size: 15px; }
+
+      /* WHY CARDS — single column */
+      .why-grid { grid-template-columns: 1fr; gap: 14px; }
+      .why-card { padding: 20px 18px; }
+      .why-title { font-size: 16px; }
+      .why-desc { font-size: 14px; }
+
+      /* PROCESS STEPS — vertical stack, centered */
+      .process-steps { grid-template-columns: 1fr; }
+      .step {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        text-align: center;
+        padding: 24px 18px;
+      }
+      .step:last-child { border-bottom: none; }
+
+      /* ADDONS HERO */
+      .addons-hero { padding: 36px 16px 30px; }
+      .addons-title { font-size: clamp(2rem, 8vw, 3.5rem); }
+      .addons-sub { font-size: 16px; }
+
+      /* ADDON CARDS — single column */
+      .addons-grid { grid-template-columns: 1fr; gap: 16px; }
+      .addon-cta { min-height: 48px; font-size: 14px; }
+
+      /* QUOTE HERO */
+      .quote-hero { padding: 36px 16px 30px; }
+      .quote-hero-inner { grid-template-columns: 1fr; gap: 24px; }
+      .quote-hero-title { font-size: clamp(2rem, 8vw, 3.25rem); }
+      .quote-hero-sub { font-size: 15px; }
+      .quote-promise-list li { font-size: 15px; }
+      .qcb-phone { font-size: 30px; }
+
+      /* FORM */
+      .form-section-wrap { padding: 32px 16px; }
+      .form-card-header { padding: 18px 22px; }
+      .form-card-title { font-size: 22px; }
+      .form-body { padding: 22px 18px; }
+      .form-grid { grid-template-columns: 1fr; gap: 14px; }
+      .fgroup label, .services-label { font-size: 13px; }
+      .fgroup input,
+      .fgroup select,
+      .fgroup textarea {
+        font-size: 16px; /* prevents iOS auto-zoom */
+        padding: 13px 14px;
+        min-height: 48px;
+      }
+      .fgroup textarea { min-height: 110px; }
+
+      /* SERVICES CHECKBOXES — 2 cols on phones, 1 col below 480 */
+      .services-checks { grid-template-columns: 1fr 1fr; }
+      .check-label {
+        font-size: 14px;
+        padding: 11px 12px;
+        min-height: 48px;
+      }
+      .check-label input { width: 18px; height: 18px; }
+
+      /* SUBMIT ROW */
+      .form-submit-row { flex-direction: column; gap: 14px; }
+      .btn-submit {
+        width: 100%;
+        min-height: 52px;
+        font-size: 22px;
+        padding: 14px 18px;
+      }
+      .form-privacy { max-width: 100%; font-size: 12px; }
+
+      /* TWO-STEP FLOW NOTE */
+      .form-step-note { font-size: 14px; padding: 12px 14px; }
+      .post-submit-book { font-size: 20px; padding: 16px; }
+
+      /* BOOK ONLINE SECTION */
+      .book-online { padding: 48px 16px; }
+      .book-online-body { font-size: 16px; }
+      .book-online-btn {
+        display: block;
+        width: 100%;
+        font-size: 18px;
+        padding: 18px;
+        min-height: 56px;
+      }
+
+      /* FOOTER */
+      footer { padding: 32px 16px 24px; }
+      .footer-logo { font-size: 26px; }
+      .footer-phone { font-size: 28px; padding: 6px 12px; }
+    }
+
+    /* SMALL PHONES (< 480px) — additional tightening */
+    @media (max-width: 480px) {
+      .services-checks { grid-template-columns: 1fr; }
+      .trust-bar-inner { gap: 24px; }
+      .trust-item { font-size: 12px; }
+      .qcb-phone { font-size: 26px; }
+    }
+
+    /* ============================================================
+       TEXAS BANNER (top-of-page, dismissible)
+    ============================================================ */
+    .tx-banner {
+      background: #C49A5F;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 0 44px;
+      letter-spacing: 0.2px;
+    }
+    .tx-banner a {
+      color: #ffffff;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .tx-banner-close {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      padding: 4px 8px;
+      line-height: 1;
+      opacity: 0.85;
+    }
+    .tx-banner-close:hover { opacity: 1; }
+    .tx-banner.hidden { display: none; }
+
+    /* ============================================================
+       SERVICE AREAS
+    ============================================================ */
+    .service-areas {
+      background: var(--white);
+      padding: 70px 24px 80px;
+    }
+    .service-areas-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .areas-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      margin-top: 30px;
+    }
+    .area-col-label {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 18px;
+      letter-spacing: 1.5px;
+      color: var(--green-dark);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--green-light);
+    }
+    .area-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .area-card {
+      background: var(--offwhite);
+      border: 1px solid var(--gray);
+      border-radius: 8px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .area-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--green);
+      background: var(--green-light);
+    }
+    .area-pin {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      color: var(--green-dark);
+    }
+    .areas-note {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .areas-note a {
+      color: var(--green-dark);
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .areas-note a:hover { text-decoration: underline; }
+
+    @media (max-width: 800px) {
+      .areas-columns { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (max-width: 480px) {
+      .area-grid { grid-template-columns: 1fr; }
+      .service-areas { padding: 50px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       TEXAS CUSTOMERS BANNER (dismissible, session-only)
+  ============================================================ -->
+  <div class="tx-banner" id="tx-banner" role="region" aria-label="Texas location">
+    <span>📍 Based in Texas? <a href="https://daveswindowninjas.surge.sh">Visit our Boerne, TX location →</a></span>
+    <button class="tx-banner-close" aria-label="Dismiss" onclick="dismissTxBanner()">✕</button>
+  </div>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="#">Dave's <span>Window</span> Ninjas</a>
+      <div class="header-right">
+        <a class="header-phone" href="tel:8586340085">858-634-0085</a>
+        <a class="btn-quote" href="#" onclick="switchTab('quote'); return false;">Free Quote</a>
+        <a class="btn-book" href="#" onclick="switchTab('quote'); return false;">Book a Job</a>
+      </div>
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu-close" aria-label="Close menu" onclick="toggleMobileMenu()">✕</button>
+    <a class="mobile-menu-link" href="#" onclick="switchTab('windows'); closeMobileMenu(); return false;">🪟 Window Cleaning</a>
+    <a class="mobile-menu-link" href="#" onclick="switchTab('addons'); closeMobileMenu(); return false;">✨ Add-On Services</a>
+    <a class="mobile-menu-link" href="#" onclick="switchTab('quote'); closeMobileMenu(); return false;">📋 Get a Quote</a>
+    <a class="mobile-menu-link" href="tel:8586340085" onclick="closeMobileMenu()">📞 858-634-0085</a>
+    <a class="mobile-menu-book" href="#" onclick="switchTab('quote'); closeMobileMenu(); return false;">Book a Job</a>
+  </div>
+
+  <!-- ============================================================
+       TAB NAV
+  ============================================================ -->
+  <nav class="tab-nav" role="tablist">
+    <div class="tab-nav-inner">
+      <button class="tab-btn active" role="tab" aria-selected="true"  onclick="switchTab('windows')">🪟 Window Cleaning</button>
+      <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('addons')">✨ Add-On Services</button>
+      <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('quote')">📋 Get a Quote</button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       TAB 1 — WINDOW CLEANING
+  ============================================================ -->
+  <div id="tab-windows" class="tab-panel active" role="tabpanel">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-eyebrow">🌴 San Diego &amp; North County</div>
+          <h1 class="hero-title">
+            Crystal Clear<br><span class="accent">Windows.</span><br>Every Time.
+          </h1>
+          <p class="hero-desc">
+            San Diego's trusted window cleaning pros for over 20 years. Serving La Jolla, Del Mar, Encinitas, Carlsbad and all of North County coastal and inland.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn-primary" href="#" onclick="switchTab('quote'); return false;">Get Your Free Quote</a>
+            <a class="btn-primary btn-primary-book" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ftx8vqZ31mUINa1tZlVe-LZMF3pJReo9cPQrM_iezJtINst_NrJ2p4DE95e_GfS94_KI-fYFq" target="_blank" rel="noopener">Book a Job</a>
+            <a class="btn-secondary" href="tel:8586340085">📞 858-634-0085</a>
+          </div>
+        </div>
+        <div class="hero-logo-wrap">
+          <img src="ninja-logo.png" alt="Dave's Window Ninjas" class="hero-logo-img" />
+        </div>
+      </div>
+    </section>
+
+    <div class="wave-wrap">
+      <svg viewBox="0 0 1000 40" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" height="40">
+        <path d="M0,0 Q250,40 500,20 Q750,0 1000,30 L1000,0 Z" fill="#0D1F56"/>
+      </svg>
+    </div>
+
+    <!-- Trust Bar (scrolling marquee) -->
+    <div class="trust-bar" aria-label="Trust highlights">
+      <div class="trust-bar-inner">
+        <div class="trust-item"><div class="trust-dot"></div>Fully Insured</div>
+        <div class="trust-item"><div class="trust-dot"></div>20 Years Experience</div>
+        <div class="trust-item"><div class="trust-dot"></div>Streak-Free Guarantee</div>
+        <div class="trust-item"><div class="trust-dot"></div>Residential &amp; Commercial</div>
+        <div class="trust-item"><div class="trust-dot"></div>Same-Week Scheduling</div>
+        <div class="trust-item"><div class="trust-dot"></div>Eco-Friendly Products</div>
+        <div class="trust-item"><div class="trust-dot"></div>North County's #1 Choice</div>
+        <!-- duplicate for seamless loop -->
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>Fully Insured</div>
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>20 Years Experience</div>
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>Streak-Free Guarantee</div>
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>Residential &amp; Commercial</div>
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>Same-Week Scheduling</div>
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>Eco-Friendly Products</div>
+        <div class="trust-item" aria-hidden="true"><div class="trust-dot"></div>North County's #1 Choice</div>
+      </div>
+    </div>
+
+    <!-- Service Tiers -->
+    <section class="section" style="background: var(--offwhite);">
+      <div class="section-inner">
+        <div class="section-label">Service Options</div>
+        <h2 class="section-title">WINDOW CLEANING PACKAGES</h2>
+        <p class="section-sub">Whether you need a quick exterior refresh or a full inside-out clean with screen washing, we have the right package for your home.</p>
+
+        <div class="tiers-grid">
+
+          <div class="tier-card">
+            <div class="tier-header">
+              <div class="tier-icon">🪟</div>
+              <div class="tier-name">Exterior Only</div>
+              <div class="tier-tagline">Quick refresh, maximum shine</div>
+            </div>
+            <div class="tier-body">
+              <div class="tier-includes">What's Included</div>
+              <ul class="tier-list">
+                <li>All exterior window panes cleaned</li>
+                <li>Streak-free squeegee finish</li>
+                <li>Window sill &amp; frame wipe-down</li>
+                <li>Professional-grade cleaning solution</li>
+                <li>Ladder work included</li>
+              </ul>
+              <button class="tier-cta" onclick="switchTab('quote')">Get a Quote →</button>
+            </div>
+          </div>
+
+          <div class="tier-card featured">
+            <div class="tier-badge">Most Popular</div>
+            <div class="tier-header">
+              <div class="tier-icon">✨</div>
+              <div class="tier-name">Full Service</div>
+              <div class="tier-tagline">Inside + Outside, top to bottom</div>
+            </div>
+            <div class="tier-body">
+              <div class="tier-includes">What's Included</div>
+              <ul class="tier-list">
+                <li>Exterior &amp; interior window panes</li>
+                <li>Screen removal, wash &amp; reinstall</li>
+                <li>Window sills, frames &amp; tracks</li>
+                <li>Streak-free squeegee on all glass</li>
+                <li>Ladder work included</li>
+                <li>Final inspection walkthrough</li>
+              </ul>
+              <button class="tier-cta" onclick="switchTab('quote')">Get a Quote →</button>
+            </div>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-header">
+              <div class="tier-icon">🏢</div>
+              <div class="tier-name">Commercial</div>
+              <div class="tier-tagline">Storefronts &amp; office buildings</div>
+            </div>
+            <div class="tier-body">
+              <div class="tier-includes">What's Included</div>
+              <ul class="tier-list">
+                <li>Exterior storefront glass</li>
+                <li>Interior glass &amp; partitions</li>
+                <li>Entry doors &amp; sidelights</li>
+                <li>Recurring service plans available</li>
+                <li>After-hours scheduling</li>
+              </ul>
+              <button class="tier-cta" onclick="switchTab('quote')">Get a Quote →</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" style="background: var(--white);">
+      <div class="section-inner">
+        <div class="section-label">Why Dave's Window Ninjas</div>
+        <h2 class="section-title">SQUEAKY CLEAN STANDARDS</h2>
+        <p class="section-sub">We treat every home like our own and every window like it's on display.</p>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">💧</div>
+            <div class="why-title">Pure Water Technology</div>
+            <div class="why-desc">We use deionized water that leaves zero minerals or residue behind — just crystal-clear glass.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🛡️</div>
+            <div class="why-title">Fully Insured</div>
+            <div class="why-desc">Fully licensed and insured. Your home and our crew are protected on every job, every time.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">📅</div>
+            <div class="why-title">Same-Week Scheduling</div>
+            <div class="why-desc">We work around your schedule. Most jobs can be booked within days, not weeks.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">✅</div>
+            <div class="why-title">Streak-Free Guarantee</div>
+            <div class="why-desc">Not happy? We come back and make it right — no questions, no hassle.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🌿</div>
+            <div class="why-title">Eco-Friendly Products</div>
+            <div class="why-desc">Safe for kids, pets, and landscaping. We care about your family and Southern California's coastal environment.</div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🌴</div>
+            <div class="why-title">San Diego Local</div>
+            <div class="why-desc">Serving North County for 20 years. We know the coastal salt spray, the hard water, and the homes — and we know how to beat them.</div>
+          </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="section-label" style="margin-top: 8px;">The Process</div>
+        <h2 class="section-title">HOW IT WORKS</h2>
+        <div class="process-steps">
+          <div class="step">
+            <div class="step-num">01</div>
+            <div class="step-title">Request a Quote</div>
+            <div class="step-desc">Fill out our quick form or give us a call. We'll get back to you same day.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">02</div>
+            <div class="step-title">Schedule Your Clean</div>
+            <div class="step-desc">Pick a time that works for you. We'll confirm and show up on time.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">03</div>
+            <div class="step-title">Ninja Magic</div>
+            <div class="step-desc">Our crew gets to work. Professional, efficient, and thorough — always.</div>
+          </div>
+          <div class="step">
+            <div class="step-num">04</div>
+            <div class="step-title">Enjoy the View</div>
+            <div class="step-desc">Crystal-clear results, guaranteed. See your home in a whole new light.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICE AREAS — SEO
+    ============================================================ -->
+    <section class="service-areas" id="service-areas">
+      <div class="service-areas-inner">
+        <div class="section-label">Service Areas</div>
+        <h2 class="section-title">Proudly Serving San Diego's Best Neighborhoods</h2>
+        <p class="section-sub">From the coast to the inland valleys — Dave's crew handles homes and businesses across all of North County.</p>
+
+        <div class="areas-columns">
+          <div>
+            <div class="area-col-label">🌊 Coastal</div>
+            <div class="area-grid">
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>La Jolla</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Del Mar</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Solana Beach</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Encinitas</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Carlsbad</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Oceanside</div>
+            </div>
+          </div>
+          <div>
+            <div class="area-col-label">🏞️ Inland North County</div>
+            <div class="area-grid">
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Carmel Valley</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Carmel Mountain Ranch</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Del Sur</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Rancho Bernardo</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Rancho Santa Fe</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>4S Ranch</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Scripps Ranch</div>
+              <div class="area-card"><svg class="area-pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>Poway</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="areas-note">Don't see your neighborhood? We likely service your area — give us a call at <a href="tel:8586340085">858-634-0085</a> and we'll let you know.</p>
+      </div>
+    </section>
+
+  </div><!-- /tab-windows -->
+
+
+  <!-- ============================================================
+       TAB 2 — ADD-ON SERVICES
+  ============================================================ -->
+  <div id="tab-addons" class="tab-panel" role="tabpanel">
+
+    <div class="addons-hero">
+      <div class="addons-hero-inner">
+        <div class="hero-eyebrow" style="margin-bottom: 14px;">Bundle &amp; Save</div>
+        <h1 class="addons-title">More Than <span class="accent">Windows.</span><br>Total Exterior Care.</h1>
+        <p class="addons-sub">Add any of these services to your window cleaning and save. Dave's Window Ninjas handles every inch of your home's exterior so you don't have to.</p>
+      </div>
+    </div>
+
+    <section class="section" style="background: var(--offwhite);">
+      <div class="section-inner">
+        <div class="addons-grid">
+
+          <div class="addon-card">
+            <div class="addon-img-area">
+              <span class="addon-emoji">☀️</span>
+              <span class="addon-tag">Energy Savings</span>
+            </div>
+            <div class="addon-body">
+              <div class="addon-name">Solar Panel Cleaning</div>
+              <p class="addon-desc">Dirty panels can lose 15–25% of their efficiency. We safely restore your panels to peak output using soft brushes and purified water — no pressure, no damage.</p>
+              <ul class="addon-bullets">
+                <li>Soft-brush, low-pressure method</li>
+                <li>Purified water rinse</li>
+                <li>Safe for all panel manufacturers</li>
+                <li>Boosts energy output immediately</li>
+              </ul>
+              <button class="addon-cta" onclick="switchTab('quote')">Add to My Quote →</button>
+            </div>
+          </div>
+
+          <div class="addon-card">
+            <div class="addon-img-area">
+              <span class="addon-emoji">🍂</span>
+              <span class="addon-tag">Protect Your Home</span>
+            </div>
+            <div class="addon-body">
+              <div class="addon-name">Gutter Cleaning</div>
+              <p class="addon-desc">Clogged gutters lead to roof damage, foundation issues, and pest problems. We clear everything out and flush your downspouts to keep water moving away from your home.</p>
+              <ul class="addon-bullets">
+                <li>Full debris removal</li>
+                <li>Downspout flush &amp; check</li>
+                <li>Gutter inspection included</li>
+                <li>Debris bagged &amp; removed</li>
+              </ul>
+              <button class="addon-cta" onclick="switchTab('quote')">Add to My Quote →</button>
+            </div>
+          </div>
+
+          <div class="addon-card">
+            <div class="addon-img-area">
+              <span class="addon-emoji">💦</span>
+              <span class="addon-tag">High Pressure</span>
+            </div>
+            <div class="addon-body">
+              <div class="addon-name">Pressure Washing</div>
+              <p class="addon-desc">Driveways, sidewalks, fences, and patios collect years of grime, oil, and mildew. Our professional-grade pressure washing blasts it all away and restores surfaces fast.</p>
+              <ul class="addon-bullets">
+                <li>Driveways &amp; walkways</li>
+                <li>Fences &amp; retaining walls</li>
+                <li>Patios &amp; concrete surfaces</li>
+                <li>Hot water units available</li>
+              </ul>
+              <button class="addon-cta" onclick="switchTab('quote')">Add to My Quote →</button>
+            </div>
+          </div>
+
+          <div class="addon-card">
+            <div class="addon-img-area">
+              <span class="addon-emoji">🏡</span>
+              <span class="addon-tag">Soft Wash</span>
+            </div>
+            <div class="addon-body">
+              <div class="addon-name">Exterior House Washing</div>
+              <p class="addon-desc">Mold, mildew, algae, and dirt on your siding make your home look older than it is. Our low-pressure soft wash system safely cleans every surface without damage.</p>
+              <ul class="addon-bullets">
+                <li>Safe for all siding types</li>
+                <li>Kills mold &amp; mildew at the root</li>
+                <li>Protects your paint &amp; finish</li>
+                <li>Boosts curb appeal instantly</li>
+              </ul>
+              <button class="addon-cta" onclick="switchTab('quote')">Add to My Quote →</button>
+            </div>
+          </div>
+
+          <div class="addon-card">
+            <div class="addon-img-area">
+              <span class="addon-emoji">🌿</span>
+              <span class="addon-tag">Restore &amp; Protect</span>
+            </div>
+            <div class="addon-body">
+              <div class="addon-name">Deck &amp; Patio Wash</div>
+              <p class="addon-desc">Wood, composite, and concrete decks build up dirt, algae, and stains over time. We clean them thoroughly and can recommend sealing and staining services to extend their life.</p>
+              <ul class="addon-bullets">
+                <li>Wood, composite &amp; concrete decks</li>
+                <li>Algae &amp; stain removal</li>
+                <li>Pressure or soft wash based on surface</li>
+                <li>Pre-season and post-season cleans</li>
+              </ul>
+              <button class="addon-cta" onclick="switchTab('quote')">Add to My Quote →</button>
+            </div>
+          </div>
+
+          <div class="addon-card">
+            <div class="addon-img-area">
+              <span class="addon-emoji">🏗️</span>
+              <span class="addon-tag">Low Pressure Safe</span>
+            </div>
+            <div class="addon-body">
+              <div class="addon-name">Roof Cleaning</div>
+              <p class="addon-desc">Black streaks on your roof are caused by algae (Gloeocapsa magma) and can shorten your roof's lifespan significantly. Our soft-wash roof treatment kills the algae and restores your roof's look without voiding warranties.</p>
+              <ul class="addon-bullets">
+                <li>Safe, low-pressure soft wash</li>
+                <li>Kills algae, moss &amp; lichen</li>
+                <li>Won't void shingle warranties</li>
+                <li>Extends roof lifespan</li>
+              </ul>
+              <button class="addon-cta" onclick="switchTab('quote')">Add to My Quote →</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /tab-addons -->
+
+
+  <!-- ============================================================
+       TAB 3 — GET A QUOTE
+  ============================================================ -->
+  <div id="tab-quote" class="tab-panel" role="tabpanel">
+
+    <!-- Hero -->
+    <div class="quote-hero">
+      <div class="quote-hero-inner">
+        <div>
+          <h1 class="quote-hero-title">Get Your <span>Free</span> Quote Today</h1>
+          <p class="quote-hero-sub">Fill out the form and Dave's crew will reach out same day — usually within a few hours. No pressure, no obligation.</p>
+          <ul class="quote-promise-list">
+            <li><span class="qp-dot"></span>Free, no-obligation estimates</li>
+            <li><span class="qp-dot"></span>Same-day response guaranteed</li>
+            <li><span class="qp-dot"></span>Transparent pricing, no surprises</li>
+            <li><span class="qp-dot"></span>Flexible scheduling</li>
+          </ul>
+        </div>
+        <div class="quote-contact-box">
+          <div class="qcb-label">Prefer to Call or Text?</div>
+          <a class="qcb-phone" href="tel:8586340085">858-634-0085</a>
+          <div class="qcb-sms">Call or text anytime — we respond fast.</div>
+          <div class="qcb-email">DavesWindowNinjas@gmail.com</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="form-section-wrap">
+      <div class="form-card">
+        <div class="form-card-header">
+          <div class="form-card-title">🥷 Request a Free Quote</div>
+          <div class="form-card-emoji">📋</div>
+        </div>
+
+        <div class="form-body">
+
+          <p class="form-step-note">
+            <strong>Step 1 of 2:</strong> Fill out the form below. After you submit, you'll get a button to book your appointment time on our calendar.
+          </p>
+
+          <!--
+          ================================================================
+          CC / CLAUDE CODE — FORM ACTION SETUP INSTRUCTIONS
+          ================================================================
+          1. Create a Google Apps Script Web App connected to the
+             "Dave's Window Ninjas — Leads" Google Sheet.
+          2. The script should:
+             a) Append each form submission as a new row in the sheet
+                with columns: Timestamp | Name | Phone | Email |
+                Address | Services | Best Time | Source | Notes
+             b) Send an email notification to DavesWindowNinjas@gmail.com
+                with all lead details.
+          3. Deploy the script as a Web App (Execute as: Me,
+             Access: Anyone). Copy the Web App URL.
+          4. Replace the placeholder below:
+             GOOGLE_APPS_SCRIPT_URL = "YOUR_WEB_APP_URL_HERE"
+          ================================================================
+          -->
+
+          <form id="quote-form" onsubmit="handleSubmit(event)">
+            <div class="form-grid">
+              <div class="fgroup">
+                <label for="f-name">Full Name *</label>
+                <input type="text" id="f-name" name="name" placeholder="Jane Smith" required />
+              </div>
+              <div class="fgroup">
+                <label for="f-phone">Phone Number *</label>
+                <input type="tel" id="f-phone" name="phone" placeholder="(858) 555-0100" required />
+              </div>
+              <div class="fgroup">
+                <label for="f-email">Email Address</label>
+                <input type="email" id="f-email" name="email" placeholder="jane@email.com" />
+              </div>
+              <div class="fgroup">
+                <label for="f-address">Service Address *</label>
+                <input type="text" id="f-address" name="address" placeholder="123 Ocean View Dr, La Jolla CA" required />
+              </div>
+              <div class="fgroup full">
+                <span class="services-label">Services Interested In</span>
+                <div class="services-checks">
+                  <label class="check-label"><input type="checkbox" name="services" value="Window Cleaning (Exterior)"> Window Cleaning — Exterior</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Window Cleaning (Interior)"> Window Cleaning — Interior</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Screen Washing"> Screen Washing</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Solar Panel Cleaning"> Solar Panel Cleaning</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Gutter Cleaning"> Gutter Cleaning</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Pressure Washing"> Pressure Washing</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="House Washing"> House Washing</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Roof Cleaning"> Roof Cleaning</label>
+                  <label class="check-label"><input type="checkbox" name="services" value="Deck & Patio Wash"> Deck &amp; Patio Wash</label>
+                </div>
+              </div>
+              <div class="fgroup">
+                <label for="f-source">How Did You Hear About Us?</label>
+                <select id="f-source" name="source">
+                  <option value="">— Select —</option>
+                  <option>Google Search</option>
+                  <option>Facebook / Instagram</option>
+                  <option>Nextdoor</option>
+                  <option>Referral / Friend</option>
+                  <option>Yard Sign / Flyer</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="fgroup">
+                <label for="f-time">Best Time to Reach You</label>
+                <select id="f-time" name="bestTime">
+                  <option value="">— Select —</option>
+                  <option>Morning (8am–12pm)</option>
+                  <option>Afternoon (12pm–5pm)</option>
+                  <option>Evening (5pm–8pm)</option>
+                  <option>Anytime</option>
+                </select>
+              </div>
+              <div class="fgroup full">
+                <label for="f-notes">Additional Notes</label>
+                <textarea id="f-notes" name="notes" placeholder="Tell us about your property — number of stories, approximate window count, special requests, etc..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn-submit" id="submit-btn">🥷 SEND MY QUOTE REQUEST</button>
+              <p class="form-privacy">We never share your info. No spam, ever.</p>
+            </div>
+
+            <div id="form-status"></div>
+          </form>
+
+        </div><!-- /form-body -->
+      </div><!-- /form-card -->
+    </div>
+
+  </div><!-- /tab-quote -->
+
+
+  <!-- ============================================================
+       BOOK ONLINE CTA SECTION
+  ============================================================ -->
+  <section class="book-online">
+    <div class="book-online-inner">
+      <h2 class="book-online-title">Book Your Service Online</h2>
+      <p class="book-online-body">Tell us about your job in our quick quote form — then pick the time you want us to show up.</p>
+      <a class="book-online-btn" href="#" onclick="switchTab('quote'); return false;">Start Booking →</a>
+      <p class="book-online-fallback">Prefer to call? <a href="tel:8586340085">858-634-0085</a></p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="footer-logo">Dave's <span>Window</span> Ninjas</div>
+    <div class="footer-tagline">Masters of the Squeegee &amp; Squeaky Clean Services</div>
+    <a class="footer-phone" href="tel:8586340085">858-634-0085</a>
+    <div class="footer-loc">San Diego, CA · North County Coastal &amp; Inland</div>
+    <hr class="footer-divider" />
+    <div class="footer-legal">&copy; 2025 Dave's Window Ninjas. All rights reserved.</div>
+  </footer>
+
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    // ================================================================
+    // CC — REPLACE THIS URL WITH YOUR GOOGLE APPS SCRIPT WEB APP URL
+    // ================================================================
+    const GOOGLE_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbytvr-goeg_rdbXyZTcNHTIf-PMQpwm8ywYFthE5Mn08NFcKgL1e4exx3eTynWQZKkZ/exec";
+    const BOOKING_URL = "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ftx8vqZ31mUINa1tZlVe-LZMF3pJReo9cPQrM_iezJtINst_NrJ2p4DE95e_GfS94_KI-fYFq";
+    // ================================================================
+
+    // Render success message + booking CTA (XSS-safe)
+    function renderBookingSuccess(statusEl, phone, devNote) {
+      statusEl.className = 'success';
+      statusEl.textContent = '✅ Quote request sent! Dave will reach out to ' + phone + ' shortly.' + (devNote || '');
+      const cta = document.createElement('a');
+      cta.className = 'post-submit-book';
+      cta.href = BOOKING_URL;
+      cta.target = '_blank';
+      cta.rel = 'noopener';
+      cta.textContent = '📅 Book My Appointment Time →';
+      const wrap = document.createElement('div');
+      wrap.style.marginTop = '14px';
+      wrap.style.fontSize = '14px';
+      wrap.style.fontWeight = '800';
+      wrap.style.color = '#0D1F56';
+      wrap.textContent = 'Step 2: pick your appointment time.';
+      statusEl.appendChild(wrap);
+      statusEl.appendChild(cta);
+      cta.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // TEXAS BANNER DISMISS (session-scoped)
+    function dismissTxBanner() {
+      const b = document.getElementById('tx-banner');
+      if (b) b.classList.add('hidden');
+      try { sessionStorage.setItem('txBannerDismissed', '1'); } catch (e) {}
+    }
+    (function restoreTxBanner() {
+      try {
+        if (sessionStorage.getItem('txBannerDismissed') === '1') {
+          const b = document.getElementById('tx-banner');
+          if (b) b.classList.add('hidden');
+        }
+      } catch (e) {}
+    })();
+
+    // TAB SWITCHER
+    function switchTab(tab) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + tab).classList.add('active');
+      const idx = ['windows','addons','quote'].indexOf(tab);
+      document.querySelectorAll('.tab-btn')[idx].classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // MOBILE MENU TOGGLE
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn  = document.getElementById('hamburger-btn');
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn  = document.getElementById('hamburger-btn');
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      menu.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    // FORM HANDLER
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const form    = document.getElementById('quote-form');
+      const status  = document.getElementById('form-status');
+      const btn     = document.getElementById('submit-btn');
+
+      const name    = document.getElementById('f-name').value.trim();
+      const phone   = document.getElementById('f-phone').value.trim();
+      const address = document.getElementById('f-address').value.trim();
+
+      if (!name || !phone || !address) {
+        status.className = 'error';
+        status.textContent = 'Please fill in Name, Phone, and Address to continue.';
+        return;
+      }
+
+      const services = [...document.querySelectorAll('input[name="services"]:checked')]
+        .map(c => c.value).join(', ') || 'Not specified';
+
+      const payload = {
+        name,
+        phone,
+        email:    document.getElementById('f-email').value.trim() || '',
+        address,
+        services,
+        source:   document.getElementById('f-source').value || 'Not specified',
+        bestTime: document.getElementById('f-time').value   || 'Not specified',
+        notes:    document.getElementById('f-notes').value.trim() || '',
+        timestamp: new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })
+      };
+
+      btn.disabled   = true;
+      btn.textContent = 'Sending...';
+      status.className   = 'loading';
+      status.textContent = 'Submitting your request...';
+
+      if (!GOOGLE_APPS_SCRIPT_URL || GOOGLE_APPS_SCRIPT_URL.includes('YOUR_')) {
+        // DEV MODE: simulate success if script URL not yet set
+        setTimeout(() => {
+          renderBookingSuccess(status, phone, ' (Dev mode — connect Google Apps Script to go live.)');
+          btn.disabled   = false;
+          btn.textContent = '🥷 SEND MY QUOTE REQUEST';
+        }, 1200);
+        return;
+      }
+
+      try {
+        await fetch(GOOGLE_APPS_SCRIPT_URL, {
+          method: 'POST',
+          mode:   'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body:   JSON.stringify(payload)
+        });
+        // no-cors returns opaque response; assume success if no throw
+        renderBookingSuccess(status, phone);
+        form.reset();
+      } catch (err) {
+        status.className   = 'error';
+        status.textContent = 'Something went wrong. Please call us directly at 858-634-0085!';
+        console.error(err);
+      } finally {
+        btn.disabled   = false;
+        btn.textContent = '🥷 SEND MY QUOTE REQUEST';
+      }
+    }
+  </script>
+
+</body>
+</html>
