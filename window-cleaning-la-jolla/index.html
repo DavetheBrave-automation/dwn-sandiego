@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Window Cleaning La Jolla CA | Dave's Window Ninjas | 858-634-0085</title>
+  <meta name="description" content="Professional window cleaning in La Jolla, CA. 20 years serving Bird Rock, La Jolla Shores, Mount Soledad & La Jolla Village. Salt-air specialists. Free quotes 858-634-0085." />
+  <meta name="keywords" content="window cleaning La Jolla, La Jolla window washing, Bird Rock window cleaning, La Jolla Shores window cleaning, Mount Soledad window cleaning, La Jolla solar panel cleaning, La Jolla glass fence cleaning" />
+  <link rel="canonical" href="https://daveswindowninjas.com/window-cleaning-la-jolla/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Window Cleaning La Jolla CA | Dave's Window Ninjas" />
+  <meta property="og:description" content="Salt-air window cleaning specialists serving Bird Rock, La Jolla Shores, Mount Soledad & La Jolla Village. 20 years. Call 858-634-0085." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://daveswindowninjas.com/window-cleaning-la-jolla/" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Dave's Window Ninjas - La Jolla",
+    "telephone": "858-634-0085",
+    "url": "https://daveswindowninjas.com/window-cleaning-la-jolla/",
+    "areaServed": "La Jolla, CA",
+    "description": "Window cleaning services in La Jolla",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Nunito', sans-serif; background: #f5f6fa; color: #1a1a2e; line-height: 1.5; }
+    :root {
+      --navy: #0D1F56; --navy-mid: #162a72; --navy-light: #1e3a9e;
+      --green: #4DB848; --green-dark: #389635; --green-light: #e8f7e7;
+      --white: #ffffff; --offwhite: #f5f6fa; --gray: #e9ecf4; --gray-mid: #c8cde0;
+      --text: #1a1a2e; --muted: #5a618a;
+      --radius: 10px; --shadow: 0 4px 20px rgba(13,31,86,0.10); --shadow-sm: 0 2px 8px rgba(13,31,86,0.08);
+    }
+    a { color: var(--navy); }
+
+    /* TEXAS BANNER */
+    .tx-banner {
+      background: #C49A5F; color: #fff; font-size: 12px; font-weight: 700;
+      height: 36px; display: flex; align-items: center; justify-content: center;
+      position: relative; padding: 0 44px; letter-spacing: 0.2px;
+    }
+    .tx-banner a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+    .tx-banner-close {
+      position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+      background: transparent; border: none; color: #fff; font-size: 16px; font-weight: 800;
+      cursor: pointer; padding: 4px 8px; line-height: 1; opacity: 0.85;
+    }
+    .tx-banner-close:hover { opacity: 1; }
+    .tx-banner.hidden { display: none; }
+
+    /* HEADER */
+    header { background: var(--navy); padding: 0 24px; position: sticky; top: 0; z-index: 200; box-shadow: 0 2px 16px rgba(0,0,0,0.25); }
+    .header-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { font-family: 'Bebas Neue', sans-serif; font-size: 28px; color: var(--white); letter-spacing: 1.5px; text-decoration: none; line-height: 1; }
+    .logo span { color: var(--green); }
+    .header-right { display: flex; align-items: center; gap: 16px; }
+    .header-phone { color: var(--green); font-weight: 800; font-size: 15px; text-decoration: none; }
+    .header-phone:hover { color: #7dd979; }
+    .btn-quote {
+      background: var(--green); color: var(--white); font-weight: 800; font-size: 13px;
+      padding: 9px 20px; border-radius: 6px; border: none; cursor: pointer;
+      letter-spacing: 0.5px; text-decoration: none; display: inline-block;
+      transition: background 0.15s ease;
+    }
+    .btn-quote:hover { background: var(--green-dark); }
+    .nav-link { color: var(--white); text-decoration: none; font-weight: 700; font-size: 14px; }
+    .nav-link:hover { color: var(--green); }
+    .hamburger { display: none; background: transparent; border: none; cursor: pointer; padding: 8px; flex-direction: column; gap: 5px; }
+    .hamburger span { display: block; width: 26px; height: 3px; background: var(--white); border-radius: 2px; }
+    @media (max-width: 720px) {
+      .header-right .nav-link, .header-right .header-phone, .header-right .btn-quote { display: none; }
+      .hamburger { display: flex; }
+    }
+
+    /* MOBILE MENU */
+    .mobile-menu {
+      position: fixed; top: 0; right: 0; bottom: 0; width: 80%; max-width: 320px;
+      background: var(--navy); padding: 80px 24px 24px; transform: translateX(100%);
+      transition: transform 0.25s ease; z-index: 300; display: flex; flex-direction: column; gap: 18px;
+      box-shadow: -4px 0 20px rgba(0,0,0,0.3);
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-menu-close {
+      position: absolute; top: 18px; right: 18px; background: transparent; border: none;
+      color: var(--white); font-size: 24px; cursor: pointer;
+    }
+    .mobile-menu a {
+      color: var(--white); text-decoration: none; font-weight: 700; font-size: 16px;
+      padding: 12px 14px; border-radius: 8px; background: rgba(255,255,255,0.06);
+    }
+    .mobile-menu a:hover { background: rgba(77,184,72,0.2); color: var(--green); }
+    .mobile-menu .mobile-menu-book { background: var(--green); color: var(--white); text-align: center; }
+
+    /* BREADCRUMB */
+    .breadcrumb { background: var(--offwhite); padding: 14px 24px; border-bottom: 1px solid var(--gray); }
+    .breadcrumb-inner { max-width: 1100px; margin: 0 auto; font-size: 13px; color: var(--muted); }
+    .breadcrumb a { color: var(--navy); text-decoration: none; font-weight: 700; }
+    .breadcrumb a:hover { color: var(--green-dark); text-decoration: underline; }
+    .breadcrumb-sep { margin: 0 8px; color: var(--gray-mid); }
+    .breadcrumb-current { color: var(--text); font-weight: 700; }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 60%, var(--navy-light) 100%);
+      color: var(--white); padding: 70px 24px 90px;
+    }
+    .hero-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; align-items: center;
+    }
+    .hero-eyebrow {
+      display: inline-block; background: rgba(77,184,72,0.18); color: var(--green);
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 800;
+      letter-spacing: 1.5px; margin-bottom: 18px; text-transform: uppercase;
+    }
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif; font-size: 54px; line-height: 1.02;
+      letter-spacing: 1px; margin-bottom: 18px;
+    }
+    .hero-title .accent { color: var(--green); }
+    .hero-desc { font-size: 17px; line-height: 1.55; color: #d9def0; margin-bottom: 28px; max-width: 560px; }
+    .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--green); color: var(--white); padding: 14px 22px;
+      border-radius: 8px; font-weight: 800; font-size: 14px; letter-spacing: 0.5px;
+      text-decoration: none; transition: transform 0.15s ease, background 0.15s ease;
+      display: inline-block;
+    }
+    .btn-primary:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .btn-secondary {
+      background: transparent; border: 2px solid var(--white); color: var(--white);
+      padding: 12px 20px; border-radius: 8px; font-weight: 800; font-size: 14px;
+      text-decoration: none; transition: background 0.15s ease;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); }
+    .hero-logo-wrap { display: flex; justify-content: center; align-items: center; }
+    .hero-logo-img {
+      max-width: 280px; width: 100%; filter: drop-shadow(0 0 30px rgba(77,184,72,0.4));
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+      .hero-title { font-size: 40px; }
+      .hero-ctas { justify-content: center; }
+      .hero-logo-img { max-width: 200px; }
+    }
+
+    /* SECTION */
+    .section { padding: 70px 24px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 2px;
+      color: var(--green-dark); margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif; font-size: 38px; letter-spacing: 1px;
+      color: var(--navy); margin-bottom: 14px; line-height: 1.1;
+    }
+    .section-sub { color: var(--muted); font-size: 16px; max-width: 720px; margin-bottom: 36px; }
+
+    /* WHY GRID */
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .why-card {
+      background: var(--white); border-radius: 12px; padding: 26px 22px;
+      box-shadow: var(--shadow-sm); border-top: 4px solid var(--green);
+    }
+    .why-icon { font-size: 30px; margin-bottom: 10px; }
+    .why-title { font-weight: 800; font-size: 17px; color: var(--navy); margin-bottom: 8px; }
+    .why-desc { color: var(--muted); font-size: 14px; line-height: 1.55; }
+    @media (max-width: 800px) { .why-grid { grid-template-columns: 1fr; } }
+
+    /* CONTENT BODY (long-form SEO) */
+    .body-content { background: var(--white); padding: 70px 24px; }
+    .body-content-inner { max-width: 800px; margin: 0 auto; }
+    .body-content p { font-size: 16px; line-height: 1.7; color: var(--text); margin-bottom: 18px; }
+    .body-content p strong { color: var(--navy); }
+    .body-content a { color: var(--green-dark); font-weight: 800; text-decoration: none; }
+    .body-content a:hover { text-decoration: underline; }
+    .body-content h3 {
+      font-family: 'Bebas Neue', sans-serif; font-size: 26px; letter-spacing: 1px;
+      color: var(--navy); margin: 32px 0 14px;
+    }
+
+    /* SERVICES */
+    .services-section { background: var(--offwhite); }
+    .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .svc-card {
+      background: var(--white); border-radius: 12px; padding: 28px 24px;
+      box-shadow: var(--shadow-sm); display: flex; gap: 18px; align-items: flex-start;
+    }
+    .svc-emoji {
+      font-size: 32px; background: var(--green-light); width: 56px; height: 56px;
+      border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .svc-title { font-weight: 800; font-size: 17px; color: var(--navy); margin-bottom: 6px; }
+    .svc-desc { color: var(--muted); font-size: 14px; line-height: 1.55; }
+    @media (max-width: 700px) { .services-grid { grid-template-columns: 1fr; } }
+
+    /* CONSIDERATIONS */
+    .considerations { background: var(--navy); color: var(--white); padding: 70px 24px; }
+    .considerations .section-label { color: var(--green); }
+    .considerations .section-title { color: var(--white); }
+    .considerations .section-sub { color: #c1c6e0; }
+    .cons-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .cons-item {
+      background: rgba(255,255,255,0.05); border-left: 4px solid var(--green);
+      padding: 20px 22px; border-radius: 6px;
+    }
+    .cons-item-title { font-weight: 800; font-size: 16px; margin-bottom: 6px; color: var(--white); }
+    .cons-item-desc { color: #c1c6e0; font-size: 14px; line-height: 1.55; }
+    @media (max-width: 700px) { .cons-grid { grid-template-columns: 1fr; } }
+
+    /* TESTIMONIAL */
+    .testimonial-section { padding: 70px 24px; background: var(--white); }
+    .testimonial-card {
+      max-width: 760px; margin: 0 auto; background: linear-gradient(135deg, var(--green-light), #fff);
+      border-radius: 16px; padding: 40px 36px; border: 1px solid var(--green-light);
+      box-shadow: var(--shadow);
+    }
+    .testimonial-quote {
+      font-size: 19px; line-height: 1.6; color: var(--navy); font-style: italic;
+      margin-bottom: 18px; position: relative; padding-left: 24px;
+    }
+    .testimonial-quote::before {
+      content: '"'; position: absolute; left: -4px; top: -16px;
+      font-family: 'Bebas Neue', sans-serif; font-size: 64px; color: var(--green);
+      line-height: 1;
+    }
+    .testimonial-author { font-weight: 800; color: var(--green-dark); font-size: 14px; }
+
+    /* MAP */
+    .map-section { padding: 0; }
+    .map-wrap {
+      height: 320px; width: 100%; background: var(--gray);
+      display: flex; align-items: center; justify-content: center; color: var(--muted);
+      position: relative; overflow: hidden;
+    }
+    .map-wrap iframe { width: 100%; height: 100%; border: 0; }
+
+    /* CTA BLOCK */
+    .cta-block {
+      background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+      color: var(--white); padding: 60px 24px; text-align: center;
+    }
+    .cta-title {
+      font-family: 'Bebas Neue', sans-serif; font-size: 38px; letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    .cta-sub { font-size: 16px; margin-bottom: 28px; opacity: 0.95; }
+    .cta-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .cta-buttons .btn-primary { background: var(--white); color: var(--green-dark); }
+    .cta-buttons .btn-primary:hover { background: #f1fff0; }
+    .cta-buttons .btn-secondary { border-color: var(--white); color: var(--white); }
+
+    /* OTHER AREAS */
+    .other-areas { padding: 60px 24px; background: var(--offwhite); }
+    .other-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 900px; margin: 24px auto 0; }
+    .other-card {
+      background: var(--white); border: 1px solid var(--gray); border-radius: 10px;
+      padding: 22px; text-decoration: none; color: var(--navy);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      display: block; text-align: center;
+    }
+    .other-card:hover { transform: translateY(-3px); border-color: var(--green); }
+    .other-card-pin { font-size: 24px; margin-bottom: 8px; }
+    .other-card-name { font-weight: 800; font-size: 16px; margin-bottom: 4px; }
+    .other-card-sub { font-size: 12px; color: var(--muted); }
+    @media (max-width: 700px) { .other-grid { grid-template-columns: 1fr; } }
+
+    /* QUOTE FORM */
+    .quote-section { padding: 70px 24px; background: var(--white); }
+    .form-card {
+      max-width: 720px; margin: 0 auto; background: var(--white); border-radius: 14px;
+      box-shadow: var(--shadow); overflow: hidden; border: 1px solid var(--gray);
+    }
+    .form-card-header {
+      background: var(--navy); color: var(--white); padding: 22px 28px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .form-card-title { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 1px; }
+    .form-body { padding: 28px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .fgroup.full { grid-column: 1 / -1; }
+    .fgroup label, .services-label { display: block; font-weight: 700; font-size: 13px; margin-bottom: 6px; color: var(--navy); }
+    .fgroup input, .fgroup select, .fgroup textarea {
+      width: 100%; padding: 11px 14px; border: 1px solid var(--gray-mid); border-radius: 8px;
+      font-family: 'Nunito', sans-serif; font-size: 14px; background: var(--white);
+    }
+    .fgroup input:focus, .fgroup select:focus, .fgroup textarea:focus {
+      outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(77,184,72,0.15);
+    }
+    .fgroup textarea { min-height: 90px; resize: vertical; }
+    .services-checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+    .check-label { font-size: 13px; font-weight: 600; color: var(--text); cursor: pointer; }
+    .form-submit-row { margin-top: 22px; }
+    .btn-submit {
+      background: var(--green); color: var(--white); border: none; padding: 14px 26px;
+      border-radius: 8px; font-weight: 800; font-size: 15px; cursor: pointer; width: 100%;
+      letter-spacing: 0.5px; transition: background 0.15s ease;
+    }
+    .btn-submit:hover:not(:disabled) { background: var(--green-dark); }
+    .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+    .form-privacy { text-align: center; font-size: 12px; color: var(--muted); margin-top: 8px; }
+    #form-status { margin-top: 18px; padding: 14px; border-radius: 8px; font-size: 14px; font-weight: 700; }
+    #form-status.success { background: var(--green-light); color: var(--green-dark); }
+    #form-status.error { background: #ffe8e8; color: #c0392b; }
+    #form-status.loading { background: #fff8d6; color: #806b00; }
+    #form-status:empty { display: none; }
+    .post-submit-book {
+      display: inline-block; background: var(--green); color: var(--white) !important;
+      padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 800; margin-top: 12px;
+    }
+    @media (max-width: 600px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .services-checks { grid-template-columns: 1fr; }
+    }
+
+    /* FOOTER */
+    footer { background: var(--navy); color: var(--white); padding: 50px 24px 30px; text-align: center; }
+    .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 1.5px; margin-bottom: 6px; }
+    .footer-logo span { color: var(--green); }
+    .footer-tagline { font-size: 13px; color: #c1c6e0; margin-bottom: 18px; }
+    .footer-phone {
+      display: inline-block; color: var(--green); font-weight: 800; font-size: 22px;
+      text-decoration: none; padding: 6px 14px; margin-bottom: 8px;
+    }
+    .footer-email { color: #c1c6e0; font-size: 14px; margin-bottom: 6px; }
+    .footer-email a { color: #c1c6e0; text-decoration: none; }
+    .footer-loc { font-size: 13px; color: #9aa3c2; margin-bottom: 20px; }
+    .footer-divider { border: none; height: 1px; background: rgba(255,255,255,0.1); margin: 18px auto; max-width: 200px; }
+    .footer-legal { font-size: 12px; color: #7a83a8; }
+    .footer-legal a { color: #c1c6e0; text-decoration: none; }
+
+    /* responsive section title */
+    @media (max-width: 600px) { .section-title { font-size: 30px; } .section { padding: 50px 16px; } .body-content, .considerations, .testimonial-section, .quote-section, .other-areas { padding: 50px 16px; } }
+  </style>
+</head>
+<body>
+
+  <!-- TEXAS BANNER -->
+  <div class="tx-banner" id="tx-banner" role="region" aria-label="Texas location">
+    <span>📍 Based in Texas? <a href="https://daveswindowninjas.surge.sh">Visit our Boerne, TX location →</a></span>
+    <button class="tx-banner-close" aria-label="Dismiss" onclick="dismissTxBanner()">✕</button>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="/">Dave's <span>Window</span> Ninjas</a>
+      <div class="header-right">
+        <a class="nav-link" href="/">Home</a>
+        <a class="nav-link" href="/#service-areas">Service Areas</a>
+        <a class="header-phone" href="tel:8586340085">858-634-0085</a>
+        <a class="btn-quote" href="#quote">Free Quote</a>
+      </div>
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false" onclick="toggleMobileMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <button class="mobile-menu-close" aria-label="Close menu" onclick="toggleMobileMenu()">✕</button>
+    <a href="/" onclick="closeMobileMenu()">🏠 Home</a>
+    <a href="/#service-areas" onclick="closeMobileMenu()">📍 Service Areas</a>
+    <a href="#quote" onclick="closeMobileMenu()">📋 Get a Quote</a>
+    <a href="tel:8586340085" onclick="closeMobileMenu()">📞 858-634-0085</a>
+    <a class="mobile-menu-book" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ftx8vqZ31mUINa1tZlVe-LZMF3pJReo9cPQrM_iezJtINst_NrJ2p4DE95e_GfS94_KI-fYFq" target="_blank" rel="noopener" onclick="closeMobileMenu()">Book a Job</a>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="breadcrumb-inner">
+      <a href="/">Home</a><span class="breadcrumb-sep">›</span>
+      <a href="/#service-areas">Service Areas</a><span class="breadcrumb-sep">›</span>
+      <span class="breadcrumb-current">La Jolla</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow">🌊 La Jolla &amp; Coastal North County</div>
+        <h1 class="hero-title">Window Cleaning in <span class="accent">La Jolla</span> — Where Salt Air Meets Sparkling Glass</h1>
+        <p class="hero-desc">For 20 years, La Jolla homeowners have trusted Dave's Window Ninjas to keep their ocean views crystal clear. From Bird Rock bungalows to Mount Soledad estates, we handle the salt spray, marine layer film, and coastal mineral deposits that ordinary window cleaning doesn't touch.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#quote">Get Your Free Quote</a>
+          <a class="btn-primary" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ftx8vqZ31mUINa1tZlVe-LZMF3pJReo9cPQrM_iezJtINst_NrJ2p4DE95e_GfS94_KI-fYFq" target="_blank" rel="noopener">Book a Job</a>
+          <a class="btn-secondary" href="tel:8586340085">📞 858-634-0085</a>
+        </div>
+      </div>
+      <div class="hero-logo-wrap">
+        <img src="/ninja-logo.png" alt="Dave's Window Ninjas — La Jolla window cleaning" class="hero-logo-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">Why La Jolla Homeowners Choose Dave's Window Ninjas</h2>
+      <p class="section-sub">Coastal homes face challenges that inland properties never do. We're built for them.</p>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🌊</div>
+          <div class="why-title">Salt-Air Specialists</div>
+          <div class="why-desc">Two decades cleaning ocean-front glass means we know what salt spray and marine layer do to your windows — and exactly how to remove it.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🛡️</div>
+          <div class="why-title">Fully Insured</div>
+          <div class="why-desc">Licensed, bonded, and insured. Your home and our crew are protected on every two-story Spanish revival, modern, and hillside property.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💧</div>
+          <div class="why-title">Pure Water Technology</div>
+          <div class="why-desc">Deionized water dissolves coastal mineral buildup without harsh chemicals — safe for your landscaping and your pool's glass fence.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📅</div>
+          <div class="why-title">HOA-Friendly Scheduling</div>
+          <div class="why-desc">Many La Jolla HOAs require quarterly window service. We coordinate directly with your association or property manager.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">✅</div>
+          <div class="why-title">Streak-Free Guarantee</div>
+          <div class="why-desc">Not happy with the results? We come back and make it right — no questions, no extra charge.</div>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🌴</div>
+          <div class="why-title">San Diego Local</div>
+          <div class="why-desc">We live here. We know La Jolla's microclimates, the marine layer pattern, and how often each neighborhood actually needs a cleaning.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LONG FORM BODY CONTENT -->
+  <section class="body-content">
+    <div class="body-content-inner">
+      <h3>Crystal-Clear Ocean Views Take More Than a Squeegee</h3>
+      <p>Owning a home in La Jolla means you've earned one of the most beautiful views in San Diego — but you've also signed up for a constant battle against salt air, marine layer film, and the fine mineral mist that drifts inland from the Pacific every single day. Windows that look freshly cleaned on Monday morning can already show a hazy film by Friday afternoon, especially on properties west of La Jolla Boulevard or anywhere along the bluffs.</p>
+      <p>For two decades, <strong>Dave's Window Ninjas</strong> has cleaned glass for La Jolla homeowners in every pocket of the village — <strong>Bird Rock</strong>, <strong>La Jolla Shores</strong>, <strong>Mount Soledad</strong>, <strong>La Jolla Village</strong>, <strong>Windansea</strong>, and the historic <strong>Muirlands</strong> estates. We've cleaned the picture windows on Spanish revivals overlooking the Cove, polished the floor-to-ceiling glass on modern builds with views of Scripps Pier, and detailed the upper-story panes on hillside homes that look straight out at the Mt. Soledad Cross. Each pocket of La Jolla has its own quirks, and after twenty years, we know them.</p>
+
+      <h3>What Salt Air Actually Does to Your Windows</h3>
+      <p>Coastal homes aren't just dealing with dust. The Pacific deposits a film of microscopic salt crystals on every exterior surface, and when the marine layer rolls in overnight, that salt absorbs moisture and bonds chemically to the glass. Combined with the calcium and silica that drift in on the breeze, this creates the milky, hard-to-remove haze that La Jolla residents know all too well. Ordinary glass cleaner just smears it around. To actually remove it, you need deionized water systems and the patience to do it right.</p>
+      <p>That's why we recommend most coastal homes in La Jolla schedule cleanings two to four times per year — not because we want more work, but because waiting longer lets the deposits etch into the glass permanently. A home in inland Carmel Valley might get away with one cleaning a year. A bluff-top La Jolla home? Quarterly, minimum.</p>
+
+      <h3>Glass Fences, Solar Panels, and Skylights</h3>
+      <p>La Jolla pool decks are full of frameless glass fences, and they're a magnet for salt residue and fingerprints. We clean them separately from window service because they take a different technique — frameless glass has no edge to brace against, and the wrong tool will leave micro-scratches. Solar panel arrays are another casualty of coastal living: salt mist can cut panel output by 15-25% if it's not cleaned twice a year. We use the same pure-water system on panels that we use on glass, so there's no chemical residue left to damage the photovoltaic surface.</p>
+
+      <h3>Two Stories, Three Stories, and Hillsides</h3>
+      <p>Most La Jolla homes have at least two stories, and many of the hillside properties have street-side access on one level and three stories down the slope on the other. We bring water-fed pole systems that reach up to 65 feet from the ground, so we don't need to set ladders on landscaped slopes or risk damage to terra cotta tile. For the genuinely tall stuff — atriums, conservatories, three-story foyers — we coordinate scaffolding or boom lift access in advance so there are no surprises on the day of service.</p>
+
+      <h3>Ready to See the Pacific the Way It's Meant to Be Seen?</h3>
+      <p>Whether you're prepping for an event, getting a property listed, or just tired of looking at the world through a salt haze, give us a call at <strong><a href="tel:8586340085">858-634-0085</a></strong> for a free quote. We'll take a look at your home (in person or via photos you send over), recommend a cleaning frequency that actually fits your exposure level, and schedule you within the week. Two decades in La Jolla means we usually know your street, often know your floor plan, and always know how to leave your glass looking like the day it was installed. Call <strong>858-634-0085</strong> or scroll down to request a quote online.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services-section">
+    <div class="section-inner">
+      <div class="section-label">Services</div>
+      <h2 class="section-title">Full Exterior Care for La Jolla Homes</h2>
+      <p class="section-sub">Our four core services — bundled, you save more.</p>
+      <div class="services-grid">
+        <div class="svc-card">
+          <div class="svc-emoji">🪟</div>
+          <div>
+            <div class="svc-title">Window Cleaning in La Jolla</div>
+            <div class="svc-desc">Interior, exterior, and screens. Pure-water rinse leaves zero mineral residue on coastal glass. Single and multi-story specialists.</div>
+          </div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-emoji">☀️</div>
+          <div>
+            <div class="svc-title">Solar Panel Cleaning for La Jolla Coastal Homes</div>
+            <div class="svc-desc">Salt mist cuts panel production by up to 25%. We restore output with chemical-free pure-water cleaning twice a year.</div>
+          </div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-emoji">🍂</div>
+          <div>
+            <div class="svc-title">Gutter Cleaning in La Jolla</div>
+            <div class="svc-desc">Eucalyptus debris, palm flowers, and coastal grit clog gutters fast. We clear, flush, and inspect downspouts.</div>
+          </div>
+        </div>
+        <div class="svc-card">
+          <div class="svc-emoji">💦</div>
+          <div>
+            <div class="svc-title">Pressure Washing La Jolla Driveways &amp; Patios</div>
+            <div class="svc-desc">Salt-stained pavers, mildewed terra cotta, and oil-spotted driveways — restored. Soft-wash methods for delicate surfaces.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSIDERATIONS -->
+  <section class="considerations">
+    <div class="section-inner">
+      <div class="section-label">Local Knowledge</div>
+      <h2 class="section-title">La Jolla-Specific Considerations</h2>
+      <p class="section-sub">Things we've learned the hard way — so you don't have to.</p>
+      <div class="cons-grid">
+        <div class="cons-item">
+          <div class="cons-item-title">🌫️ Salt Air &amp; Marine Layer Damage</div>
+          <div class="cons-item-desc">The combination of nightly fog and Pacific salt creates a chemical etch that worsens the longer you wait. Quarterly cleaning prevents permanent damage to the glass surface.</div>
+        </div>
+        <div class="cons-item">
+          <div class="cons-item-title">🏊 Glass Pool Fences</div>
+          <div class="cons-item-desc">Frameless pool fencing requires specialized cleaning — the wrong squeegee or pad will leave micro-scratches that look like permanent streaks under direct sun.</div>
+        </div>
+        <div class="cons-item">
+          <div class="cons-item-title">🪜 Two- and Three-Story Homes</div>
+          <div class="cons-item-desc">Hillside La Jolla properties often have three stories on the downslope side. We use water-fed poles to 65 feet and coordinate lift access for taller atriums.</div>
+        </div>
+        <div class="cons-item">
+          <div class="cons-item-title">📋 HOA-Required Cleaning Schedules</div>
+          <div class="cons-item-desc">Many La Jolla associations and gated communities require documented quarterly service. We provide certificates of completion and coordinate directly with property managers.</div>
+        </div>
+        <div class="cons-item">
+          <div class="cons-item-title">☀️ Solar Panel Production Loss</div>
+          <div class="cons-item-desc">Salt mist on photovoltaic glass can cut output by 15-25% over six months. Twice-annual panel cleaning recovers nearly all lost production.</div>
+        </div>
+        <div class="cons-item">
+          <div class="cons-item-title">🌅 Westward-Facing Picture Windows</div>
+          <div class="cons-item-desc">Sunset light reveals every streak, smear, and mineral spot. We use deionized water and finish-pass detailing on west-facing glass so it disappears at golden hour.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial-section">
+    <div class="testimonial-card">
+      <p class="testimonial-quote">Dave's crew has been cleaning our Bird Rock home for three years. The salt air is brutal on our ocean-facing windows but they handle it every time. Worth every dollar.</p>
+      <div class="testimonial-author">— S. Patterson, Bird Rock</div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="map-section">
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps?q=La+Jolla,+CA&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Service area map — La Jolla, CA"></iframe>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-block">
+    <h2 class="cta-title">Ready for Crystal-Clear La Jolla Views?</h2>
+    <p class="cta-sub">Free quotes. Same-week scheduling. 20 years of San Diego coastal experience.</p>
+    <div class="cta-buttons">
+      <a class="btn-primary" href="#quote">Get a Free Quote</a>
+      <a class="btn-primary" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ftx8vqZ31mUINa1tZlVe-LZMF3pJReo9cPQrM_iezJtINst_NrJ2p4DE95e_GfS94_KI-fYFq" target="_blank" rel="noopener">Book a Job</a>
+      <a class="btn-secondary" href="tel:8586340085">📞 858-634-0085</a>
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section class="quote-section" id="quote">
+    <div class="form-card">
+      <div class="form-card-header">
+        <div class="form-card-title">🥷 Request a Free La Jolla Quote</div>
+      </div>
+      <div class="form-body">
+        <form id="quote-form" onsubmit="handleSubmit(event)">
+          <div class="form-grid">
+            <div class="fgroup"><label for="f-name">Full Name *</label><input type="text" id="f-name" name="name" placeholder="Jane Smith" required /></div>
+            <div class="fgroup"><label for="f-phone">Phone Number *</label><input type="tel" id="f-phone" name="phone" placeholder="(858) 555-0100" required /></div>
+            <div class="fgroup"><label for="f-email">Email Address</label><input type="email" id="f-email" name="email" placeholder="jane@email.com" /></div>
+            <div class="fgroup"><label for="f-address">Service Address *</label><input type="text" id="f-address" name="address" placeholder="123 Ocean View Dr, La Jolla CA" required /></div>
+            <div class="fgroup full">
+              <span class="services-label">Services Interested In</span>
+              <div class="services-checks">
+                <label class="check-label"><input type="checkbox" name="services" value="Window Cleaning (Exterior)"> Window Cleaning — Exterior</label>
+                <label class="check-label"><input type="checkbox" name="services" value="Window Cleaning (Interior)"> Window Cleaning — Interior</label>
+                <label class="check-label"><input type="checkbox" name="services" value="Solar Panel Cleaning"> Solar Panel Cleaning</label>
+                <label class="check-label"><input type="checkbox" name="services" value="Glass Fence Cleaning"> Glass Fence Cleaning</label>
+                <label class="check-label"><input type="checkbox" name="services" value="Gutter Cleaning"> Gutter Cleaning</label>
+                <label class="check-label"><input type="checkbox" name="services" value="Pressure Washing"> Pressure Washing</label>
+              </div>
+            </div>
+            <div class="fgroup full"><label for="f-notes">Additional Notes</label><textarea id="f-notes" name="notes" placeholder="Tell us about your property — stories, approximate window count, HOA, special requests..."></textarea></div>
+          </div>
+          <div class="form-submit-row">
+            <button type="submit" class="btn-submit" id="submit-btn">🥷 SEND MY QUOTE REQUEST</button>
+            <p class="form-privacy">We never share your info. No spam, ever.</p>
+          </div>
+          <div id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- OTHER AREAS -->
+  <section class="other-areas">
+    <div class="section-inner">
+      <div class="section-label" style="text-align:center;">Nearby Service Areas</div>
+      <h2 class="section-title" style="text-align:center;">Other Areas We Serve</h2>
+      <div class="other-grid">
+        <a class="other-card" href="/window-cleaning-del-mar/">
+          <div class="other-card-pin">📍</div>
+          <div class="other-card-name">Del Mar</div>
+          <div class="other-card-sub">Race-Track-Ready Clean</div>
+        </a>
+        <a class="other-card" href="/window-cleaning-rancho-santa-fe/">
+          <div class="other-card-pin">📍</div>
+          <div class="other-card-name">Rancho Santa Fe</div>
+          <div class="other-card-sub">Discreet Estate Service</div>
+        </a>
+        <a class="other-card" href="/#service-areas">
+          <div class="other-card-pin">🗺️</div>
+          <div class="other-card-name">All Service Areas</div>
+          <div class="other-card-sub">North County Coastal &amp; Inland</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Dave's <span>Window</span> Ninjas</div>
+    <div class="footer-tagline">Masters of the Squeegee &amp; Squeaky Clean Services</div>
+    <a class="footer-phone" href="tel:8586340085">858-634-0085</a>
+    <div class="footer-email"><a href="mailto:DavesWindowNinjas@gmail.com">DavesWindowNinjas@gmail.com</a></div>
+    <div class="footer-loc">San Diego, CA · Serving La Jolla &amp; North County</div>
+    <hr class="footer-divider" />
+    <div class="footer-legal">&copy; 2026 Dave's Window Ninjas. All rights reserved. · <a href="/">Home</a></div>
+  </footer>
+
+  <script>
+    const GOOGLE_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbytvr-goeg_rdbXyZTcNHTIf-PMQpwm8ywYFthE5Mn08NFcKgL1e4exx3eTynWQZKkZ/exec";
+    const BOOKING_URL = "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3ftx8vqZ31mUINa1tZlVe-LZMF3pJReo9cPQrM_iezJtINst_NrJ2p4DE95e_GfS94_KI-fYFq";
+    const PAGE_SOURCE = "La Jolla Landing Page";
+
+    function dismissTxBanner() {
+      const b = document.getElementById('tx-banner');
+      if (b) b.classList.add('hidden');
+      try { sessionStorage.setItem('txBannerDismissed', '1'); } catch (e) {}
+    }
+    (function restoreTxBanner() {
+      try {
+        if (sessionStorage.getItem('txBannerDismissed') === '1') {
+          const b = document.getElementById('tx-banner');
+          if (b) b.classList.add('hidden');
+        }
+      } catch (e) {}
+    })();
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn  = document.getElementById('hamburger-btn');
+      const open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      menu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn  = document.getElementById('hamburger-btn');
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      menu.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function renderBookingSuccess(statusEl, phone, devNote) {
+      statusEl.className = 'success';
+      statusEl.textContent = '✅ Quote request sent! Dave will reach out to ' + phone + ' shortly.' + (devNote || '');
+      const wrap = document.createElement('div');
+      wrap.style.marginTop = '14px';
+      wrap.style.fontSize = '14px';
+      wrap.style.fontWeight = '800';
+      wrap.style.color = '#0D1F56';
+      wrap.textContent = 'Step 2: pick your appointment time.';
+      const cta = document.createElement('a');
+      cta.className = 'post-submit-book';
+      cta.href = BOOKING_URL;
+      cta.target = '_blank';
+      cta.rel = 'noopener';
+      cta.textContent = '📅 Book My Appointment Time →';
+      statusEl.appendChild(wrap);
+      statusEl.appendChild(cta);
+      cta.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const form    = document.getElementById('quote-form');
+      const status  = document.getElementById('form-status');
+      const btn     = document.getElementById('submit-btn');
+      const name    = document.getElementById('f-name').value.trim();
+      const phone   = document.getElementById('f-phone').value.trim();
+      const address = document.getElementById('f-address').value.trim();
+
+      if (!name || !phone || !address) {
+        status.className = 'error';
+        status.textContent = 'Please fill in Name, Phone, and Address to continue.';
+        return;
+      }
+      const services = [...document.querySelectorAll('input[name="services"]:checked')].map(c => c.value).join(', ') || 'Not specified';
+      const payload = {
+        name, phone,
+        email:    document.getElementById('f-email').value.trim() || '',
+        address, services,
+        source:   PAGE_SOURCE,
+        bestTime: 'Not specified',
+        notes:    document.getElementById('f-notes').value.trim() || '',
+        timestamp: new Date().toLocaleString('en-US', { timeZone: 'America/Los_Angeles' })
+      };
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      status.className = 'loading';
+      status.textContent = 'Submitting your request...';
+      try {
+        await fetch(GOOGLE_APPS_SCRIPT_URL, {
+          method: 'POST', mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        renderBookingSuccess(status, phone);
+        form.reset();
+      } catch (err) {
+        status.className = 'error';
+        status.textContent = 'Something went wrong. Please call us directly at 858-634-0085!';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '🥷 SEND MY QUOTE REQUEST';
+      }
+    }
+  </script>
+</body>
+</html>
